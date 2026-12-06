@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-05",
-  "checkedAt": "2026-12-05T01:35:46.525300+00:00",
-  "label": "自动收录 · 最近一次检索 2026-12-05 01:35 UTC",
+  "date": "2026-12-06",
+  "checkedAt": "2026-12-06T01:22:59.946721+00:00",
+  "label": "自动收录 · 最近一次检索 2026-12-06 01:22 UTC",
   "papers": [
     {
       "id": "p-84197c3197c6caf8d1",
@@ -955,7 +955,5 @@
     "Google DeepMind 官方博客",
     "Google AI 官方博客"
   ],
-  "issues": [
-    "Google DeepMind 官方博客: not well-formed (invalid token): line 1, column 0"
-  ]
+  "issues": []
 }
