@@ -1,8 +1,41 @@
 {
-  "date": "2026-12-07",
-  "checkedAt": "2026-12-07T01:26:20.740388+00:00",
-  "label": "自动收录 · 最近一次检索 2026-12-07 01:26 UTC",
+  "date": "2026-12-08",
+  "checkedAt": "2026-12-08T02:06:16.165602+00:00",
+  "label": "自动收录 · 最近一次检索 2026-12-08 02:06 UTC",
   "papers": [
+    {
+      "id": "p-b0ee567eb3baec456a",
+      "title": "Generative AI search boosts perceived result quality regardless of the underlying information availability",
+      "en": "Generative AI search boosts perceived result quality regardless of the underlying information availability",
+      "authors": "Marianne Aubin Le Quéré, Isabel Corpus, Stephen Dong, Mor Naaman",
+      "date": "2026-12-04",
+      "updatedAt": "2026-12-04",
+      "venue": "arXiv（预印本）",
+      "type": "工作论文",
+      "topic": [
+        "AI摘要"
+      ],
+      "public": false,
+      "researchThemes": [
+        "AI中介传播与AI信息中介",
+        "AI摘要与公众意见"
+      ],
+      "relevance": "重点关注",
+      "sourceTier": "预印本（非同行评议）",
+      "abstract": "The broad introduction of generative AI into popular search engines is reshaping global information access. What happens when these AI summaries are generated in low-quality information environments? We used the natural variation in availability of information for U.S. counties to perform a large-scale audit of Google's AI Overview (AIO) feature of generated search summaries. Issuing 115 civic queries across all 3,000+ U.S. counties at two different time points, we show that Google's AIOs are generated at very high rates even in information-sparse environments, and that summaries generated for lower-resourced counties disproportionately draw on databases and aggregators over local news or government sources. A pre-registered online experiment (N = 1,971) further demonstrates that participants consistently perceive AIOs as more relevant and more credible than traditional search results. AIOs also substantially reduce participants' propensity to click on cited sources. Additionally, our results indicate that, when evaluating AIOs, people may have a harder time distinguishing between high and low-information environments. Together, these findings suggest that AI-based search makes information seem more reliable than traditional search results, and washes out the differences between low- and high-quality information. Generally, while AIOs seem to build on high-quality information when available, they undermine it in two major ways: people are less likely to engage with sources directly, and they may not notice when high-quality information is gone.",
+      "analysisStatus": "待解读",
+      "method": "预印本，研究方法需核对全文。",
+      "question": "依据题名和摘要筛选，研究问题需进一步确认。",
+      "finding": "作者摘要（未核对全文）：The broad introduction of generative AI into popular search engines is reshaping global information access. What happens when these AI summaries are generated in low-quality information environments? We used the natural variation in availability of information for U.S. counties to perform a large-scale audit of Google's AI Overview (AIO) feature of generated search summaries. Issuing 115 civic queries across all 3,000+ U.S. counties at two different time points, we show that Google's AIOs are generated at very high rates even in information-sparse environments, and that summaries generated for lower-resourced counties disproportionately draw on databases and aggregators over local news or government sources. A pre-registered online experiment (N = 1,971) further demonstrates that participants consistently perceive AIOs as more relevant and more credible than traditional search results. AIOs also substantially reduce participants' propensity to click on cited sources. Additionally, our results indicate that, when evaluating AIOs, people may have a harder time distinguishing between high and low-information environments. Together, these findings suggest that AI-based search makes information seem more reliable than traditional search results, and washes out the differences between low- and high-quality information. Generally, while AIOs seem to build on high-quality information when available, they undermine it in two major ways: people are less likely to engage with sources directly, and they may not notice when high-quality information is gone.",
+      "scope": "arXiv 首次发布 2026-12-04，最新修订 2026-12-04；未核对全文。",
+      "significance": "候选研究；公共讨论属性尚未核查。",
+      "tags": [
+        "自动收录",
+        "预印本",
+        "待精读"
+      ],
+      "url": "https://arxiv.org/abs/2612.08402v1"
+    },
     {
       "id": "p-84197c3197c6caf8d1",
       "title": "Free to Leave, Choosing to Stay: Websites and Google's AI Overviews Opt-Out",
@@ -543,6 +576,19 @@
     }
   ],
   "tech": [
+    {
+      "id": "t-cc0676b033594f75df",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "date": "2026-12-07",
+      "source": "Google AI 官方博客",
+      "excerpt": "官方 RSS 摘要（未阅读全文核对）：Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "impact": "研究启发待补充；不能仅凭标题判断效果。",
+      "tags": [
+        "自动收录",
+        "官方动态"
+      ],
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
+    },
     {
       "id": "t-4346a676d698d15a2e",
       "title": "Introducing mid-conversation instructions in the Gemini API",
