@@ -1,8 +1,40 @@
 {
-  "date": "2026-12-08",
-  "checkedAt": "2026-12-08T02:06:16.165602+00:00",
-  "label": "自动收录 · 最近一次检索 2026-12-08 02:06 UTC",
+  "date": "2026-12-09",
+  "checkedAt": "2026-12-09T01:30:03.409258+00:00",
+  "label": "自动收录 · 最近一次检索 2026-12-09 01:30 UTC",
   "papers": [
+    {
+      "id": "p-40a7c8a71a99a242fe",
+      "title": "Minimizing Polarization and Disagreement in AI-Mediated Communication",
+      "en": "Minimizing Polarization and Disagreement in AI-Mediated Communication",
+      "authors": "Atsushi Miyauchi",
+      "date": "2026-12-05",
+      "updatedAt": "2026-12-05",
+      "venue": "arXiv（预印本）",
+      "type": "工作论文",
+      "topic": [
+        "AI摘要"
+      ],
+      "public": false,
+      "researchThemes": [
+        "AI中介传播与AI信息中介"
+      ],
+      "relevance": "方法／理论参考",
+      "sourceTier": "预印本（非同行评议）",
+      "abstract": "Communication on social media is increasingly mediated by AI systems that help users compose and revise messages. Such mediation can alter users' expressed opinions, potentially amplifying polarization and disagreement. We initiate the study of algorithmic interventions to mitigate these effects. We introduce an AI-mediated Friedkin--Johnsen opinion-dynamics model with stance-preserving extremizing mediation, in which AI systems transform opinions before they are perceived by others while preserving their stances and amplifying their magnitudes. Based on this model, we formulate the AI-mediation deactivation problem: deactivate AI mediation for a limited number of users to minimize the polarization--disagreement index at equilibrium. We establish strong inapproximability for this problem, motivating practical heuristics. Although a naive greedy algorithm is a natural benchmark, it requires recomputing an equilibrium for every remaining node at each iteration, which is computationally prohibitive on large networks. To address this issue, we derive an approximate improvement score that exploits the structure of the equilibrium dynamics to estimate the objective decrease caused by deactivating each node. The scores of all nodes can be computed collectively using a single sparse adjoint linear solve. This yields the Approximate-Improvement-Screened Greedy algorithm (AIS-Greedy), which screens candidates using the score and performs exact equilibrium evaluations only within the screened set. Experiments on real-world social networks show that AIS-Greedy nearly matches naive greedy in solution quality while substantially reducing running time.",
+      "analysisStatus": "待解读",
+      "method": "预印本，研究方法需核对全文。",
+      "question": "依据题名和摘要筛选，研究问题需进一步确认。",
+      "finding": "作者摘要（未核对全文）：Communication on social media is increasingly mediated by AI systems that help users compose and revise messages. Such mediation can alter users' expressed opinions, potentially amplifying polarization and disagreement. We initiate the study of algorithmic interventions to mitigate these effects. We introduce an AI-mediated Friedkin--Johnsen opinion-dynamics model with stance-preserving extremizing mediation, in which AI systems transform opinions before they are perceived by others while preserving their stances and amplifying their magnitudes. Based on this model, we formulate the AI-mediation deactivation problem: deactivate AI mediation for a limited number of users to minimize the polarization--disagreement index at equilibrium. We establish strong inapproximability for this problem, motivating practical heuristics. Although a naive greedy algorithm is a natural benchmark, it requires recomputing an equilibrium for every remaining node at each iteration, which is computationally prohibitive on large networks. To address this issue, we derive an approximate improvement score that exploits the structure of the equilibrium dynamics to estimate the objective decrease caused by deactivating each node. The scores of all nodes can be computed collectively using a single sparse adjoint linear solve. This yields the Approximate-Improvement-Screened Greedy algorithm (AIS-Greedy), which screens candidates using the score and performs exact equilibrium evaluations only within the screened set. Experiments on real-world social networks show that AIS-Greedy nearly matches naive greedy in solution quality while substantially reducing running time.",
+      "scope": "arXiv 首次发布 2026-12-05，最新修订 2026-12-05；未核对全文。",
+      "significance": "候选研究；公共讨论属性尚未核查。",
+      "tags": [
+        "自动收录",
+        "预印本",
+        "待精读"
+      ],
+      "url": "https://arxiv.org/abs/2612.08941v1"
+    },
     {
       "id": "p-b0ee567eb3baec456a",
       "title": "Generative AI search boosts perceived result quality regardless of the underlying information availability",
@@ -576,6 +608,19 @@
     }
   ],
   "tech": [
+    {
+      "id": "t-6e720a665ec56d087e",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "date": "2026-12-08",
+      "source": "OpenAI 官方动态",
+      "excerpt": "官方 RSS 摘要（未阅读全文核对）：See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "impact": "研究启发待补充；不能仅凭标题判断效果。",
+      "tags": [
+        "自动收录",
+        "官方动态"
+      ],
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
+    },
     {
       "id": "t-cc0676b033594f75df",
       "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
