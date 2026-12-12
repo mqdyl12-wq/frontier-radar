@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-11",
-  "checkedAt": "2026-12-11T01:50:35.224043+00:00",
-  "label": "自动收录 · 最近一次检索 2026-12-11 01:50 UTC",
+  "date": "2026-12-12",
+  "checkedAt": "2026-12-12T01:47:47.941605+00:00",
+  "label": "自动收录 · 最近一次检索 2026-12-12 01:47 UTC",
   "papers": [
     {
       "id": "p-40a7c8a71a99a242fe",
@@ -641,6 +641,32 @@
     }
   ],
   "tech": [
+    {
+      "id": "t-c530ccf1893932c2fb",
+      "title": "Introducing GPT‑6.3 Astra",
+      "date": "2026-12-11",
+      "source": "OpenAI 官方动态",
+      "excerpt": "官方 RSS 摘要（未阅读全文核对）：We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "impact": "研究启发待补充；不能仅凭标题判断效果。",
+      "tags": [
+        "自动收录",
+        "官方动态"
+      ],
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+    },
+    {
+      "id": "t-e81222d1930030d56a",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "date": "2026-12-11",
+      "source": "OpenAI 官方动态",
+      "excerpt": "官方 RSS 摘要（未阅读全文核对）：Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "impact": "研究启发待补充；不能仅凭标题判断效果。",
+      "tags": [
+        "自动收录",
+        "官方动态"
+      ],
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+    },
     {
       "id": "t-e472e806ce2378d496",
       "title": "Try your Google AI Ultra plan in eligible coding agents",
