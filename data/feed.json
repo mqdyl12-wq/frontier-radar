@@ -1,8 +1,41 @@
 {
-  "date": "2026-12-14",
-  "checkedAt": "2026-12-14T01:52:24.759290+00:00",
-  "label": "自动收录 · 最近一次检索 2026-12-14 01:52 UTC",
+  "date": "2026-12-15",
+  "checkedAt": "2026-12-15T01:50:32.579585+00:00",
+  "label": "自动收录 · 最近一次检索 2026-12-15 01:50 UTC",
   "papers": [
+    {
+      "id": "p-dd9db045e43d3e980c",
+      "title": "Temporal Dynamics of Topical Relevance",
+      "en": "Temporal Dynamics of Topical Relevance",
+      "authors": "Jüri Keller, Alisa Rieger, Timo Breuer, Ran Yu, Stefan Dietze, Philipp Schaer",
+      "date": "2026-12-11",
+      "updatedAt": "2026-12-11",
+      "venue": "arXiv（预印本）",
+      "type": "工作论文",
+      "topic": [
+        "AI摘要"
+      ],
+      "public": false,
+      "researchThemes": [
+        "AI中介传播与AI信息中介",
+        "AI摘要与公众意见"
+      ],
+      "relevance": "重点关注",
+      "sourceTier": "预印本（非同行评议）",
+      "abstract": "Information needs on dynamic topics, which require up-to-date answers, challenge information access systems. Static LLMs and search systems cannot keep pace with rapidly evolving information and relevance. Empirical evidence on temporal changes in relevance and how dynamic topics are handled by search engines is limited. We present a longitudinal study of human relevance assessments for web search results, retrieved for 20 dynamic and 10 stable topics at three points in time. We find that search engine result pages for dynamic topics change substantially more often than those for stable topics: after only one day, an average of 47.5\\% of their results have been replaced. They also differ structurally, for example, only 27\\% contain an AI Overview, compared with 73\\% for stable topics. Human relevance assessments for dynamic topics are likewise less stable: 60\\% of the assessed items change relevance grade at least once and show considerably lower inter-assessor agreement compared to static topics. Finally, synthetic relevance assessments from three LLMs do not reproduce the temporal label changes observed on human assessors, even when the underlying web pages change. Our findings show that relevance judgments for dynamic topics are often not temporally robust and that synthetic assessments do not capture this instability by default. Therefore, special care is required when assessing dynamic information needs.",
+      "analysisStatus": "待解读",
+      "method": "预印本，研究方法需核对全文。",
+      "question": "依据题名和摘要筛选，研究问题需进一步确认。",
+      "finding": "作者摘要（未核对全文）：Information needs on dynamic topics, which require up-to-date answers, challenge information access systems. Static LLMs and search systems cannot keep pace with rapidly evolving information and relevance. Empirical evidence on temporal changes in relevance and how dynamic topics are handled by search engines is limited. We present a longitudinal study of human relevance assessments for web search results, retrieved for 20 dynamic and 10 stable topics at three points in time. We find that search engine result pages for dynamic topics change substantially more often than those for stable topics: after only one day, an average of 47.5\\% of their results have been replaced. They also differ structurally, for example, only 27\\% contain an AI Overview, compared with 73\\% for stable topics. Human relevance assessments for dynamic topics are likewise less stable: 60\\% of the assessed items change relevance grade at least once and show considerably lower inter-assessor agreement compared to static topics. Finally, synthetic relevance assessments from three LLMs do not reproduce the temporal label changes observed on human assessors, even when the underlying web pages change. Our findings show that relevance judgments for dynamic topics are often not temporally robust and that synthetic assessments do not capture this instability by default. Therefore, special care is required when assessing dynamic information needs.",
+      "scope": "arXiv 首次发布 2026-12-11，最新修订 2026-12-11；未核对全文。",
+      "significance": "候选研究；公共讨论属性尚未核查。",
+      "tags": [
+        "自动收录",
+        "预印本",
+        "待精读"
+      ],
+      "url": "https://arxiv.org/abs/2612.18447v1"
+    },
     {
       "id": "p-40a7c8a71a99a242fe",
       "title": "Minimizing Polarization and Disagreement in AI-Mediated Communication",
@@ -641,6 +674,19 @@
     }
   ],
   "tech": [
+    {
+      "id": "t-cf43bdf1328935a67e",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "date": "2026-12-14",
+      "source": "OpenAI 官方动态",
+      "excerpt": "官方 RSS 摘要（未阅读全文核对）：Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "impact": "研究启发待补充；不能仅凭标题判断效果。",
+      "tags": [
+        "自动收录",
+        "官方动态"
+      ],
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
+    },
     {
       "id": "t-c530ccf1893932c2fb",
       "title": "Introducing GPT‑6.3 Astra",
