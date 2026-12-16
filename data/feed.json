@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-15",
-  "checkedAt": "2026-12-15T01:50:32.579585+00:00",
-  "label": "自动收录 · 最近一次检索 2026-12-15 01:50 UTC",
+  "date": "2026-12-16",
+  "checkedAt": "2026-12-16T01:22:57.957556+00:00",
+  "label": "自动收录 · 最近一次检索 2026-12-16 01:22 UTC",
   "papers": [
     {
       "id": "p-dd9db045e43d3e980c",
@@ -674,6 +674,32 @@
     }
   ],
   "tech": [
+    {
+      "id": "t-a1bd67d3452098ef51",
+      "title": "A more helpful creative agent in Google Flow",
+      "date": "2026-12-15",
+      "source": "Google AI 官方博客",
+      "excerpt": "官方 RSS 摘要（未阅读全文核对）：Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+      "impact": "研究启发待补充；不能仅凭标题判断效果。",
+      "tags": [
+        "自动收录",
+        "官方动态"
+      ],
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+    },
+    {
+      "id": "t-a97f5886210b874242",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "date": "2026-12-15",
+      "source": "Google AI 官方博客",
+      "excerpt": "官方 RSS 摘要（未阅读全文核对）：See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+      "impact": "研究启发待补充；不能仅凭标题判断效果。",
+      "tags": [
+        "自动收录",
+        "官方动态"
+      ],
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+    },
     {
       "id": "t-cf43bdf1328935a67e",
       "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
