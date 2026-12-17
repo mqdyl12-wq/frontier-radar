@@ -1,8 +1,40 @@
 {
-  "date": "2026-12-16",
-  "checkedAt": "2026-12-16T01:22:57.957556+00:00",
-  "label": "自动收录 · 最近一次检索 2026-12-16 01:22 UTC",
+  "date": "2026-12-17",
+  "checkedAt": "2026-12-17T01:06:25.791133+00:00",
+  "label": "自动收录 · 最近一次检索 2026-12-17 01:06 UTC",
   "papers": [
+    {
+      "id": "p-d33b0c171a409bba6f",
+      "title": "Agency of Expression: Labeling of Human and AI Speakers in Online Environments",
+      "en": "Agency of Expression: Labeling of Human and AI Speakers in Online Environments",
+      "authors": "Gowri S. Swamy, D. Alex Hughes, Coye Cheshire",
+      "date": "2026-12-15",
+      "updatedAt": "2026-12-15",
+      "venue": "arXiv（预印本）",
+      "type": "工作论文",
+      "topic": [
+        "AI摘要"
+      ],
+      "public": false,
+      "researchThemes": [
+        "AI中介传播与AI信息中介"
+      ],
+      "relevance": "方法／理论参考",
+      "sourceTier": "预印本（非同行评议）",
+      "abstract": "AI-mediated communication is reshaping how people interact with information online. Because perceptions of an author influence trust, belief, and information sharing, we examine how author identity affects attitudes toward misinformation text and its governance. In a preregistered survey experiment of 450 U.S. respondents, participants viewed pretested AI-generated misinformative text that was attributed either to a human or an AI author. Participants were significantly less likely to attribute agency of expression to AI authors, an effect that did not vary by age or partisanship. Regardless of author attribution, respondents generally favored free expression while also wanting author identity disclosed. However, author attribution substantially affected moderation preferences: participants were most likely to support content removal when text was labeled AI-generated and most likely to support no moderation when it was labeled human-generated. These findings highlight how perceptions of AI authors shape judgments of expression, moderation, and governance in increasingly AI-mediated information environments.",
+      "analysisStatus": "待解读",
+      "method": "预印本，研究方法需核对全文。",
+      "question": "依据题名和摘要筛选，研究问题需进一步确认。",
+      "finding": "作者摘要（未核对全文）：AI-mediated communication is reshaping how people interact with information online. Because perceptions of an author influence trust, belief, and information sharing, we examine how author identity affects attitudes toward misinformation text and its governance. In a preregistered survey experiment of 450 U.S. respondents, participants viewed pretested AI-generated misinformative text that was attributed either to a human or an AI author. Participants were significantly less likely to attribute agency of expression to AI authors, an effect that did not vary by age or partisanship. Regardless of author attribution, respondents generally favored free expression while also wanting author identity disclosed. However, author attribution substantially affected moderation preferences: participants were most likely to support content removal when text was labeled AI-generated and most likely to support no moderation when it was labeled human-generated. These findings highlight how perceptions of AI authors shape judgments of expression, moderation, and governance in increasingly AI-mediated information environments.",
+      "scope": "arXiv 首次发布 2026-12-15，最新修订 2026-12-15；未核对全文。",
+      "significance": "候选研究；公共讨论属性尚未核查。",
+      "tags": [
+        "自动收录",
+        "预印本",
+        "待精读"
+      ],
+      "url": "https://arxiv.org/abs/2612.23580v1"
+    },
     {
       "id": "p-dd9db045e43d3e980c",
       "title": "Temporal Dynamics of Topical Relevance",
@@ -675,6 +707,45 @@
   ],
   "tech": [
     {
+      "id": "t-426d0015ac9915237d",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "date": "2026-12-16",
+      "source": "Google DeepMind 官方博客",
+      "excerpt": "官方 RSS 摘要（未阅读全文核对）：摘要缺失，详见官方原文。",
+      "impact": "研究启发待补充；不能仅凭标题判断效果。",
+      "tags": [
+        "自动收录",
+        "官方动态"
+      ],
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+    },
+    {
+      "id": "t-4cebee8e00bfdb0d77",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "date": "2026-12-16",
+      "source": "Google DeepMind 官方博客",
+      "excerpt": "官方 RSS 摘要（未阅读全文核对）：摘要缺失，详见官方原文。",
+      "impact": "研究启发待补充；不能仅凭标题判断效果。",
+      "tags": [
+        "自动收录",
+        "官方动态"
+      ],
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+    },
+    {
+      "id": "t-624afa75f327c5f9ad",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "date": "2026-12-16",
+      "source": "Google AI 官方博客",
+      "excerpt": "官方 RSS 摘要（未阅读全文核对）：Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "impact": "研究启发待补充；不能仅凭标题判断效果。",
+      "tags": [
+        "自动收录",
+        "官方动态"
+      ],
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    },
+    {
       "id": "t-a1bd67d3452098ef51",
       "title": "A more helpful creative agent in Google Flow",
       "date": "2026-12-15",
@@ -699,6 +770,32 @@
         "官方动态"
       ],
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+    },
+    {
+      "id": "t-c6f69cb6981c8bfd8f",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "date": "2026-12-15",
+      "source": "Google DeepMind 官方博客",
+      "excerpt": "官方 RSS 摘要（未阅读全文核对）：摘要缺失，详见官方原文。",
+      "impact": "研究启发待补充；不能仅凭标题判断效果。",
+      "tags": [
+        "自动收录",
+        "官方动态"
+      ],
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
+    },
+    {
+      "id": "t-33f75fa8623c51b024",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "date": "2026-12-15",
+      "source": "Google DeepMind 官方博客",
+      "excerpt": "官方 RSS 摘要（未阅读全文核对）：摘要缺失，详见官方原文。",
+      "impact": "研究启发待补充；不能仅凭标题判断效果。",
+      "tags": [
+        "自动收录",
+        "官方动态"
+      ],
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
     },
     {
       "id": "t-cf43bdf1328935a67e",
@@ -1203,7 +1300,5 @@
     "Google DeepMind 官方博客",
     "Google AI 官方博客"
   ],
-  "issues": [
-    "Google DeepMind 官方博客: not well-formed (invalid token): line 1, column 0"
-  ]
+  "issues": []
 }
