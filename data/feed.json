@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-21",
-  "checkedAt": "2026-12-21T05:36:56.932436+00:00",
-  "label": "自动收录 · 最近一次检索 2026-12-21 05:36 UTC",
+  "date": "2026-12-22",
+  "checkedAt": "2026-12-22T06:42:02.798960+00:00",
+  "label": "自动收录 · 最近一次检索 2026-12-22 06:42 UTC",
   "papers": [
     {
       "id": "p-d33b0c171a409bba6f",
@@ -707,6 +707,45 @@
   ],
   "tech": [
     {
+      "id": "t-446ffdd3202a17c57a",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "date": "2026-12-21",
+      "source": "OpenAI 官方动态",
+      "excerpt": "官方 RSS 摘要（未阅读全文核对）：In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "impact": "研究启发待补充；不能仅凭标题判断效果。",
+      "tags": [
+        "自动收录",
+        "官方动态"
+      ],
+      "url": "https://openai.com/index/gpt-ada-physics"
+    },
+    {
+      "id": "t-8d12fe1fc95325c9ac",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "date": "2026-12-21",
+      "source": "OpenAI 官方动态",
+      "excerpt": "官方 RSS 摘要（未阅读全文核对）：With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "impact": "研究启发待补充；不能仅凭标题判断效果。",
+      "tags": [
+        "自动收录",
+        "官方动态"
+      ],
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
+    },
+    {
+      "id": "t-7bcfd617ed679f3244",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "date": "2026-12-21",
+      "source": "OpenAI 官方动态",
+      "excerpt": "官方 RSS 摘要（未阅读全文核对）：Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "impact": "研究启发待补充；不能仅凭标题判断效果。",
+      "tags": [
+        "自动收录",
+        "官方动态"
+      ],
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+    },
+    {
       "id": "t-88f5bfc0a828ea1a25",
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
       "date": "2026-12-18",
@@ -1326,5 +1365,7 @@
     "Google DeepMind 官方博客",
     "Google AI 官方博客"
   ],
-  "issues": []
+  "issues": [
+    "Google DeepMind 官方博客: not well-formed (invalid token): line 1, column 0"
+  ]
 }
