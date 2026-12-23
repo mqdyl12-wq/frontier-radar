@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-22",
-  "checkedAt": "2026-12-22T06:42:02.798960+00:00",
-  "label": "自动收录 · 最近一次检索 2026-12-22 06:42 UTC",
+  "date": "2026-12-23",
+  "checkedAt": "2026-12-23T05:58:14.168113+00:00",
+  "label": "自动收录 · 最近一次检索 2026-12-23 05:58 UTC",
   "papers": [
     {
       "id": "p-d33b0c171a409bba6f",
@@ -706,6 +706,19 @@
     }
   ],
   "tech": [
+    {
+      "id": "t-485b3725f878d0a2ea",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "date": "2026-12-22",
+      "source": "OpenAI 官方动态",
+      "excerpt": "官方 RSS 摘要（未阅读全文核对）：Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "impact": "研究启发待补充；不能仅凭标题判断效果。",
+      "tags": [
+        "自动收录",
+        "官方动态"
+      ],
+      "url": "https://openai.com/index/chatgpt-financial-services-updates"
+    },
     {
       "id": "t-446ffdd3202a17c57a",
       "title": "GPT-Ada helps physicists make progress on decades-old problems",
