@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-23",
-  "checkedAt": "2026-12-23T05:58:14.168113+00:00",
-  "label": "自动收录 · 最近一次检索 2026-12-23 05:58 UTC",
+  "date": "2026-12-24",
+  "checkedAt": "2026-12-24T05:59:57.882013+00:00",
+  "label": "自动收录 · 最近一次检索 2026-12-24 05:59 UTC",
   "papers": [
     {
       "id": "p-d33b0c171a409bba6f",
@@ -363,6 +363,38 @@
       "url": "https://arxiv.org/abs/2611.19655v1"
     },
     {
+      "id": "p-143587e0472c2cccaf",
+      "title": "Stance Drift: How AI-mediated Communication Distorts Our Message",
+      "en": "Stance Drift: How AI-mediated Communication Distorts Our Message",
+      "authors": "Lingchong Liu, Yanfei Zhou, Jacob Bien, Y. X. Rachel Wang, Lucy Xia, Xin Tong",
+      "date": "2026-10-03",
+      "updatedAt": "2026-12-23",
+      "venue": "arXiv（预印本）",
+      "type": "工作论文",
+      "topic": [
+        "AI摘要"
+      ],
+      "public": false,
+      "researchThemes": [
+        "AI中介传播与AI信息中介"
+      ],
+      "relevance": "方法／理论参考",
+      "sourceTier": "预印本（非同行评议）",
+      "abstract": "Large language models (LLMs) increasingly mediate human communication, from drafting emails to summarizing scientific reports, yet whether they faithfully preserve a speaker's position remains largely untested. We model AI-mediated communication as a two-step generation-extraction pipeline: one LLM produces an argument from a specified stance, and a second LLM extracts the stance from that argument. We represent the pipeline as a probabilistic state transition over five Likert-type stance categories and define the stance preservation rate (SPR) as the average probability that the extracted stance matches the initial stance. Across 112 debate propositions, none of the nine LLMs tested exceeded an SPR of 0.7 under the default configuration. Three drift patterns accounted for most of the drift: polarization, deviation from neutrality, and flipping. Among the mitigation strategies tested, including in-context learning, multiple extraction with shuffled options, assertion, and reflection, the SPR rose most, to 0.775, when medium reasoning effort was added to a reflection prompt for GPT-5.4, yet polarization remained the largest pattern, with 0.119 of the transition mass. An exploratory comparison with human extraction on a single proposition suggests that drift arises at both the generation and the extraction stage. These results point to a fidelity gap in AI-mediated communication, with implications for journalism, policy deliberation, scientific communication, and other domains where opinion-laden messages pass through language models.",
+      "analysisStatus": "待解读",
+      "method": "预印本，研究方法需核对全文。",
+      "question": "依据题名和摘要筛选，研究问题需进一步确认。",
+      "finding": "作者摘要（未核对全文）：Large language models (LLMs) increasingly mediate human communication, from drafting emails to summarizing scientific reports, yet whether they faithfully preserve a speaker's position remains largely untested. We model AI-mediated communication as a two-step generation-extraction pipeline: one LLM produces an argument from a specified stance, and a second LLM extracts the stance from that argument. We represent the pipeline as a probabilistic state transition over five Likert-type stance categories and define the stance preservation rate (SPR) as the average probability that the extracted stance matches the initial stance. Across 112 debate propositions, none of the nine LLMs tested exceeded an SPR of 0.7 under the default configuration. Three drift patterns accounted for most of the drift: polarization, deviation from neutrality, and flipping. Among the mitigation strategies tested, including in-context learning, multiple extraction with shuffled options, assertion, and reflection, the SPR rose most, to 0.775, when medium reasoning effort was added to a reflection prompt for GPT-5.4, yet polarization remained the largest pattern, with 0.119 of the transition mass. An exploratory comparison with human extraction on a single proposition suggests that drift arises at both the generation and the extraction stage. These results point to a fidelity gap in AI-mediated communication, with implications for journalism, policy deliberation, scientific communication, and other domains where opinion-laden messages pass through language models.",
+      "scope": "arXiv 首次发布 2026-10-03，最新修订 2026-12-23；未核对全文。",
+      "significance": "候选研究；公共讨论属性尚未核查。",
+      "tags": [
+        "自动收录",
+        "预印本",
+        "待精读"
+      ],
+      "url": "https://arxiv.org/abs/2610.04620v2"
+    },
+    {
       "id": "c-liu-zhang",
       "title": "用户生成内容的 AI 摘要积极性偏差及其对公众情绪的影响",
       "en": "Positivity Bias in AI-Generated Summaries of User-Generated Content: Exploring Its Sources and Impact on Public Sentiment",
@@ -718,6 +750,19 @@
         "官方动态"
       ],
       "url": "https://openai.com/index/chatgpt-financial-services-updates"
+    },
+    {
+      "id": "t-405742c61e44c0a924",
+      "title": "Bringing real-time security oversight to AI agents",
+      "date": "2026-12-22",
+      "source": "Google DeepMind 官方博客",
+      "excerpt": "官方 RSS 摘要（未阅读全文核对）：An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "impact": "研究启发待补充；不能仅凭标题判断效果。",
+      "tags": [
+        "自动收录",
+        "官方动态"
+      ],
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
     },
     {
       "id": "t-446ffdd3202a17c57a",
@@ -1378,7 +1423,5 @@
     "Google DeepMind 官方博客",
     "Google AI 官方博客"
   ],
-  "issues": [
-    "Google DeepMind 官方博客: not well-formed (invalid token): line 1, column 0"
-  ]
+  "issues": []
 }
