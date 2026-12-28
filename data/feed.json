@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-27",
-  "checkedAt": "2026-12-27T05:41:21.657487+00:00",
-  "label": "自动收录 · 最近一次检索 2026-12-27 05:41 UTC",
+  "date": "2026-12-28",
+  "checkedAt": "2026-12-28T06:24:24.596567+00:00",
+  "label": "自动收录 · 最近一次检索 2026-12-28 06:24 UTC",
   "papers": [
     {
       "id": "p-d33b0c171a409bba6f",
@@ -738,6 +738,19 @@
     }
   ],
   "tech": [
+    {
+      "id": "t-626a9cf1fa76876d35",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "date": "2026-12-27",
+      "source": "Google DeepMind 官方博客",
+      "excerpt": "官方 RSS 摘要（未阅读全文核对）：摘要缺失，详见官方原文。",
+      "impact": "研究启发待补充；不能仅凭标题判断效果。",
+      "tags": [
+        "自动收录",
+        "官方动态"
+      ],
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    },
     {
       "id": "t-485b3725f878d0a2ea",
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
