@@ -1,8 +1,40 @@
 {
-  "date": "2026-12-31",
-  "checkedAt": "2026-12-31T06:16:26.139539+00:00",
-  "label": "自动收录 · 最近一次检索 2026-12-31 06:16 UTC",
+  "date": "2027-01-01",
+  "checkedAt": "2027-01-01T06:50:14.540867+00:00",
+  "label": "自动收录 · 最近一次检索 2027-01-01 06:50 UTC",
   "papers": [
+    {
+      "id": "p-639b94e5c6d059a3f9",
+      "title": "Visibility in Generative Search: The Role of Engagement Signals",
+      "en": "Visibility in Generative Search: The Role of Engagement Signals",
+      "authors": "Shayan Alipour, Niloufar Naeeni, Mehdi Kargar, Morteza Zihayat",
+      "date": "2026-12-31",
+      "updatedAt": "2026-12-31",
+      "venue": "arXiv（预印本）",
+      "type": "工作论文",
+      "topic": [
+        "AI摘要"
+      ],
+      "public": false,
+      "researchThemes": [
+        "AI中介传播与AI信息中介"
+      ],
+      "relevance": "方法／理论参考",
+      "sourceTier": "预印本（非同行评议）",
+      "abstract": "Generative search engines are transforming content visibility by replacing ranked links with synthesized answers and citation panels. While online content accompanied by engagement signals, such as social media posts, are prevalent, the extent to which these signals influence citation allocation within generative search remains understudied. We examine these dynamics in a controlled generative search environment built over a corpus of 149K Instagram posts across three domains, with four language models and four presentation conditions that vary in ranking order and whether engagement signals are shown. We find that altering the presentation reshapes which sources are cited from an identical candidate pool. By controlling for position, relevance, and linguistic features, we show that when engagement signals are present, posts with higher engagement are systematically more likely to be cited. Further, we show that while this effect is modest, the resulting shift toward popularity comes at the cost of source relevance, and this bias is amplified when the candidate pool is also ordered by popularity. Our findings underscore the need to account for engagement signals in the design and evaluation of these systems, particularly as generative search engines risk implicitly operationalizing engagement signals as proxies for informational value.",
+      "analysisStatus": "待解读",
+      "method": "预印本，研究方法需核对全文。",
+      "question": "依据题名和摘要筛选，研究问题需进一步确认。",
+      "finding": "作者摘要（未核对全文）：Generative search engines are transforming content visibility by replacing ranked links with synthesized answers and citation panels. While online content accompanied by engagement signals, such as social media posts, are prevalent, the extent to which these signals influence citation allocation within generative search remains understudied. We examine these dynamics in a controlled generative search environment built over a corpus of 149K Instagram posts across three domains, with four language models and four presentation conditions that vary in ranking order and whether engagement signals are shown. We find that altering the presentation reshapes which sources are cited from an identical candidate pool. By controlling for position, relevance, and linguistic features, we show that when engagement signals are present, posts with higher engagement are systematically more likely to be cited. Further, we show that while this effect is modest, the resulting shift toward popularity comes at the cost of source relevance, and this bias is amplified when the candidate pool is also ordered by popularity. Our findings underscore the need to account for engagement signals in the design and evaluation of these systems, particularly as generative search engines risk implicitly operationalizing engagement signals as proxies for informational value.",
+      "scope": "arXiv 首次发布 2026-12-31，最新修订 2026-12-31；未核对全文。",
+      "significance": "候选研究；公共讨论属性尚未核查。",
+      "tags": [
+        "自动收录",
+        "预印本",
+        "待精读"
+      ],
+      "url": "https://arxiv.org/abs/2612.49665v1"
+    },
     {
       "id": "p-3b78aa0b3e70fafa3a",
       "title": "Will This Answer Survive More Search? Forecasting Evidence Fragility in Generative Search",
@@ -1514,5 +1546,7 @@
     "Google DeepMind 官方博客",
     "Google AI 官方博客"
   ],
-  "issues": []
+  "issues": [
+    "Google DeepMind 官方博客: not well-formed (invalid token): line 1, column 0"
+  ]
 }
